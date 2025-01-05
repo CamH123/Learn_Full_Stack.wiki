@@ -1,6 +1,11 @@
 Welcome to the Learn_Full_Stack wiki!
 
-This repository will track my journey to learn full stack development.
+This repository will track my journey to self-study and learn full stack development.
+Parts:
+1. HTML/CSS
+2. Javascript
+3. Databases / Backend
+
 
 Date Started 1/1/2025
 
